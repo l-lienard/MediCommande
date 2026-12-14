@@ -8,16 +8,12 @@ Application de bureau Windows avec un espace **praticien** pour commander et un 
 
 <br>
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET Framework](https://img.shields.io/badge/.NET_Framework-4.7.2-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![WinForms](https://img.shields.io/badge/WinForms-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-![MySql.Data](https://img.shields.io/badge/MySql.Data-26.7.0-4479A1?style=flat-square)
-![bcrypt](https://img.shields.io/badge/mots_de_passe-bcrypt-2E7D32?style=flat-square)
-![SQL](https://img.shields.io/badge/requêtes-paramétrées-2E7D32?style=flat-square)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET Framework](https://img.shields.io/badge/.NET_Framework-4.7.2-512BD4?style=flat-square)
+![WinForms](https://img.shields.io/badge/WinForms-0078D4?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![bcrypt](https://img.shields.io/badge/bcrypt-2E7D32?style=flat-square)
 ![BTS SIO](https://img.shields.io/badge/BTS_SIO-SLAM-0B6E79?style=flat-square)
-![AP3-4](https://img.shields.io/badge/AP3--4-Mission_1-0B6E79?style=flat-square)
 
 </div>
 
@@ -224,7 +220,7 @@ MediCommande/
 
 **Lorenzo Lienard** · BTS SIO option SLAM
 
-[![GitHub](https://img.shields.io/badge/GitHub-l--lienard-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/l-lienard)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lorenzo_Lienard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lorenzo-lienard-208082404/)
+[![GitHub](https://img.shields.io/badge/GitHub-l--lienard-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/l-lienard)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lorenzo_Lienard-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lorenzo-lienard-208082404/)
 
 </div>
